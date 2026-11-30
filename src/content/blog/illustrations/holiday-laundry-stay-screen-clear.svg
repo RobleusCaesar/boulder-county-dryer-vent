@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+  <title>Turn the dryer off if you leave or go to bed, empty the lint screen, and keep combustibles off the dryer</title>
+  <rect width="1280" height="720" fill="#F6F1EA"/>
+
+  <!-- Stay -->
+  <rect x="32" y="36" width="392" height="648" fill="#FBF9F6" stroke="#C9C1B6" stroke-width="1.5"/>
+  <rect x="32" y="36" width="392" height="8" fill="#E8632B"/>
+  <circle cx="228" cy="128" r="36" fill="#FDE8DF" stroke="#E8632B" stroke-width="3"/>
+  <path d="M210 132 L228 114 L246 132" fill="none" stroke="#E8632B" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="216" y="130" width="24" height="18" fill="#FDE8DF" stroke="#E8632B" stroke-width="2.4"/>
+  <rect x="224" y="138" width="8" height="10" fill="#E8632B"/>
+  <text x="228" y="196" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="32" font-weight="650" fill="#1F2A37">Stay</text>
+  <text x="228" y="230" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="500" fill="#5C6770">While it runs</text>
+  <g font-family="Inter, Liberation Sans, sans-serif" font-size="22" font-weight="600" fill="#1F2A37">
+    <circle cx="78" cy="300" r="16" fill="#FDE8DF" stroke="#E8632B" stroke-width="2"/>
+    <text x="78" y="306" text-anchor="middle" font-size="16" font-weight="700" fill="#E8632B">1</text>
+    <text x="108" y="307">Turn it off if you leave</text>
+
+    <circle cx="78" cy="372" r="16" fill="#FDE8DF" stroke="#E8632B" stroke-width="2"/>
+    <text x="78" y="378" text-anchor="middle" font-size="16" font-weight="700" fill="#E8632B">2</text>
+    <text x="108" y="379">Turn it off at bedtime</text>
+
+    <circle cx="78" cy="444" r="16" fill="#FDE8DF" stroke="#E8632B" stroke-width="2"/>
+    <text x="78" y="450" text-anchor="middle" font-size="16" font-weight="700" fill="#E8632B">3</text>
+    <text x="108" y="451">Do not run it overnight</text>
+
+    <circle cx="78" cy="516" r="16" fill="#FDE8DF" stroke="#E8632B" stroke-width="2"/>
+    <text x="78" y="522" text-anchor="middle" font-size="16" font-weight="700" fill="#E8632B">4</text>
+    <text x="108" y="523">Smoke or flame: call 911</text>
+  </g>
+  <text x="228" y="620" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#E8632B">Turn it off if you leave</text>
+  <text x="228" y="646" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#E8632B">or when you go to bed</text>
+
+  <!-- Screen -->
+  <rect x="444" y="36" width="392" height="648" fill="#FBF9F6" stroke="#C9C1B6" stroke-width="1.5"/>
+  <rect x="444" y="36" width="392" height="8" fill="#2E8B57"/>
+  <circle cx="640" cy="128" r="36" fill="#E7F4EC" stroke="#2E8B57" stroke-width="3"/>
+  <rect x="620" y="114" width="40" height="28" rx="2" fill="#FBF9F6" stroke="#2E8B57" stroke-width="2"/>
+  <g stroke="#2E8B57" stroke-width="1.1" opacity="0.75">
+    <line x1="626" y1="122" x2="654" y2="122"/>
+    <line x1="626" y1="128" x2="654" y2="128"/>
+    <line x1="626" y1="134" x2="654" y2="134"/>
+    <line x1="630" y1="118" x2="630" y2="138"/>
+    <line x1="640" y1="118" x2="640" y2="138"/>
+    <line x1="650" y1="118" x2="650" y2="138"/>
+  </g>
+  <path d="M626 130 H654" stroke="#C4A574" stroke-width="3" stroke-linecap="round"/>
+  <text x="640" y="196" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="32" font-weight="650" fill="#1F2A37">Screen</text>
+  <text x="640" y="230" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="500" fill="#5C6770">Every load</text>
+  <g font-family="Inter, Liberation Sans, sans-serif" font-size="22" font-weight="600" fill="#1F2A37">
+    <circle cx="490" cy="300" r="16" fill="#E7F4EC" stroke="#2E8B57" stroke-width="2"/>
+    <text x="490" y="306" text-anchor="middle" font-size="16" font-weight="700" fill="#2E8B57">1</text>
+    <text x="520" y="307">Before or after each load</text>
+
+    <circle cx="490" cy="372" r="16" fill="#E7F4EC" stroke="#2E8B57" stroke-width="2"/>
+    <text x="490" y="378" text-anchor="middle" font-size="16" font-weight="700" fill="#2E8B57">2</text>
+    <text x="520" y="379">Filter stays in place</text>
+
+    <circle cx="490" cy="444" r="16" fill="#E7F4EC" stroke="#2E8B57" stroke-width="2"/>
+    <text x="490" y="450" text-anchor="middle" font-size="16" font-weight="700" fill="#2E8B57">3</text>
+    <text x="520" y="451">Wash it if a film builds</text>
+
+    <circle cx="490" cy="516" r="16" fill="#E7F4EC" stroke="#2E8B57" stroke-width="2"/>
+    <text x="490" y="522" text-anchor="middle" font-size="16" font-weight="700" fill="#2E8B57">4</text>
+    <text x="520" y="523">Let it dry, then reseat it</text>
+  </g>
+  <text x="640" y="620" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#2E8B57">The screen is not</text>
+  <text x="640" y="646" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#2E8B57">the duct</text>
+
+  <!-- Clear -->
+  <rect x="856" y="36" width="392" height="648" fill="#FBF9F6" stroke="#C9C1B6" stroke-width="1.5"/>
+  <rect x="856" y="36" width="392" height="8" fill="#1F2A37"/>
+  <circle cx="1052" cy="128" r="36" fill="#EEF1F4" stroke="#1F2A37" stroke-width="3"/>
+  <rect x="1036" y="116" width="32" height="24" rx="2" fill="none" stroke="#1F2A37" stroke-width="2.4"/>
+  <path d="M1040 116 L1052 108 L1064 116" fill="none" stroke="#1F2A37" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="1052" y="196" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="32" font-weight="650" fill="#1F2A37">Clear</text>
+  <text x="1052" y="230" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="500" fill="#5C6770">Around the dryer</text>
+  <g font-family="Inter, Liberation Sans, sans-serif" font-size="22" font-weight="600" fill="#1F2A37">
+    <circle cx="902" cy="300" r="16" fill="#EEF1F4" stroke="#1F2A37" stroke-width="2"/>
+    <text x="902" y="306" text-anchor="middle" font-size="16" font-weight="700" fill="#1F2A37">1</text>
+    <text x="932" y="307">No boxes or paper</text>
+
+    <circle cx="902" cy="372" r="16" fill="#EEF1F4" stroke="#1F2A37" stroke-width="2"/>
+    <text x="902" y="378" text-anchor="middle" font-size="16" font-weight="700" fill="#1F2A37">2</text>
+    <text x="932" y="379">No luggage on the hose</text>
+
+    <circle cx="902" cy="444" r="16" fill="#EEF1F4" stroke="#1F2A37" stroke-width="2"/>
+    <text x="902" y="450" text-anchor="middle" font-size="16" font-weight="700" fill="#1F2A37">3</text>
+    <text x="932" y="451">No solvents in the drum</text>
+
+    <circle cx="902" cy="516" r="16" fill="#EEF1F4" stroke="#1F2A37" stroke-width="2"/>
+    <text x="902" y="522" text-anchor="middle" font-size="16" font-weight="700" fill="#1F2A37">4</text>
+    <text x="932" y="523">Do not pack the drum</text>
+  </g>
+  <text x="1052" y="620" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2A37">Leave the floor the way</text>
+  <text x="1052" y="646" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2A37">it was before guests</text>
+</svg>

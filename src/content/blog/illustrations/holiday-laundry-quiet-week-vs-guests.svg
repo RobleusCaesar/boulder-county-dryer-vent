@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+  <title>A thin lint film after fewer loads, and a heavier coat in the same duct after a week of guest laundry</title>
+  <rect width="1280" height="720" fill="#F6F1EA"/>
+
+  <rect x="36" y="36" width="590" height="648" fill="#FBF9F6" stroke="#C9C1B6" stroke-width="1.5"/>
+  <rect x="36" y="36" width="590" height="8" fill="#2E8B57"/>
+  <text x="331" y="108" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="32" font-weight="650" fill="#1F2A37">Fewer loads</text>
+  <text x="331" y="146" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="20" font-weight="500" fill="#5C6770">A quiet week on the same duct</text>
+
+  <!-- Thin-coat duct -->
+  <path d="M110 196 H520 a22 22 0 0 1 22 22 v0 a22 22 0 0 1 -22 22 H110" fill="#D5DCE3" stroke="#5E6A75" stroke-width="2.2"/>
+  <path d="M124 208 H508 a10 10 0 0 1 10 10 v0 a10 10 0 0 1 -10 10 H124" fill="#F4F8FA"/>
+  <path d="M160 226 H470" stroke="#E7D3B0" stroke-width="3" stroke-linecap="round"/>
+  <g transform="rotate(-24 548 196)">
+    <rect x="542" y="196" width="8" height="48" rx="2" fill="#1F2A37"/>
+  </g>
+
+  <g font-family="Inter, Liberation Sans, sans-serif" font-size="24" font-weight="600" fill="#1F2A37">
+    <circle cx="110" cy="340" r="22" fill="#E7F4EC" stroke="#2E8B57" stroke-width="2.4"/>
+    <path d="M99 340 l7 8 16-18" fill="none" stroke="#2E8B57" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="150" y="348">Thin coat in the pipe</text>
+
+    <circle cx="110" cy="424" r="22" fill="#E7F4EC" stroke="#2E8B57" stroke-width="2.4"/>
+    <path d="M99 424 l7 8 16-18" fill="none" stroke="#2E8B57" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="150" y="432">Air still reaches the hood</text>
+
+    <circle cx="110" cy="508" r="22" fill="#E7F4EC" stroke="#2E8B57" stroke-width="2.4"/>
+    <path d="M99 508 l7 8 16-18" fill="none" stroke="#2E8B57" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="150" y="516">Screen cleared each load</text>
+
+    <circle cx="110" cy="592" r="22" fill="#E7F4EC" stroke="#2E8B57" stroke-width="2.4"/>
+    <path d="M99 592 l7 8 16-18" fill="none" stroke="#2E8B57" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="150" y="600">Flap can still open</text>
+  </g>
+
+  <rect x="654" y="36" width="590" height="648" fill="#FBF9F6" stroke="#C9C1B6" stroke-width="1.5"/>
+  <rect x="654" y="36" width="590" height="8" fill="#E8632B"/>
+  <text x="949" y="108" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="32" font-weight="650" fill="#1F2A37">Guest week</text>
+  <text x="949" y="146" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="20" font-weight="500" fill="#5C6770">Towels, sheets, and extra clothes</text>
+
+  <!-- Heavier coat, same duct shape -->
+  <path d="M728 188 H1138 a22 22 0 0 1 22 22 v16 a22 22 0 0 1 -22 22 H728" fill="#D5DCE3" stroke="#5E6A75" stroke-width="2.2"/>
+  <path d="M742 202 H1124 a10 10 0 0 1 10 10 v12 a10 10 0 0 1 -10 10 H742" fill="#F4F8FA"/>
+  <path d="M770 214 C860 208 980 210 1100 216 L1100 230 C980 226 860 230 770 232 Z" fill="#D7C4A2"/>
+  <g fill="#8A6430" opacity="0.55">
+    <circle cx="820" cy="222" r="2"/>
+    <circle cx="900" cy="220" r="2.2"/>
+    <circle cx="980" cy="223" r="1.8"/>
+    <circle cx="1060" cy="221" r="2"/>
+  </g>
+  <g transform="rotate(-18 1166 188)">
+    <rect x="1160" y="188" width="8" height="52" rx="2" fill="#1F2A37"/>
+  </g>
+
+  <!-- Small towel stack -->
+  <g>
+    <rect x="730" y="168" width="46" height="12" rx="2" fill="#F4E6DC" stroke="#C4A48E" stroke-width="1"/>
+    <rect x="734" y="156" width="46" height="12" rx="2" fill="#E7C8B4" stroke="#C4A48E" stroke-width="1"/>
+    <rect x="728" y="144" width="46" height="12" rx="2" fill="#FBF9F6" stroke="#C9C1B6" stroke-width="1"/>
+  </g>
+
+  <g font-family="Inter, Liberation Sans, sans-serif" font-size="24" font-weight="600" fill="#1F2A37">
+    <circle cx="728" cy="340" r="22" fill="#FDE8DF" stroke="#E8632B" stroke-width="2.4"/>
+    <text x="728" y="348" text-anchor="middle" font-size="18" font-weight="700" fill="#E8632B">+</text>
+    <text x="768" y="348">More lint in the same duct</text>
+
+    <circle cx="728" cy="424" r="22" fill="#FDE8DF" stroke="#E8632B" stroke-width="2.4"/>
+    <text x="728" y="432" text-anchor="middle" font-size="18" font-weight="700" fill="#E8632B">+</text>
+    <text x="768" y="432">Settles in elbows and sags</text>
+
+    <circle cx="728" cy="508" r="22" fill="#FDE8DF" stroke="#E8632B" stroke-width="2.4"/>
+    <text x="728" y="516" text-anchor="middle" font-size="18" font-weight="700" fill="#E8632B">+</text>
+    <text x="768" y="516">Screen still needs each load</text>
+
+    <circle cx="728" cy="592" r="22" fill="#FDE8DF" stroke="#E8632B" stroke-width="2.4"/>
+    <text x="728" y="600" text-anchor="middle" font-size="18" font-weight="700" fill="#E8632B">+</text>
+    <text x="768" y="600">Hood can pack up sooner</text>
+  </g>
+</svg>
