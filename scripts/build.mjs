@@ -136,6 +136,9 @@ for (const t of towns) write(routes.seoArea(t.seoSlug), townRedirect(t));
 write("/terms/", redirectPage("Terms of service", `${site.url}${routes.terms}`));
 write("/privacy/", redirectPage("Privacy policy", `${site.url}${routes.privacy}`));
 
+// Truncated legacy blog URL (seen in site hits Oct 21–Nov 1) → full foil-vs-metal post.
+write("/blog/foil-vs-metal-dryer-vent-duct-boulder-/", redirectPage("Foil vs metal dryer duct", `${site.url}${routes.post("foil-vs-metal-dryer-vent-duct-boulder-county")}`));
+
 // 404, sitemap, robots, .nojekyll
 write("/404.html", notFoundPage());
 
