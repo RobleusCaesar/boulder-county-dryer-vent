@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+  <title>A short side-wall dryer run beside a stacked closet dryer that turns twice before a roof cap</title>
+  <rect width="1280" height="720" fill="#F6F1EA"/>
+
+  <rect x="36" y="36" width="590" height="648" fill="#FBF9F6" stroke="#C9C1B6" stroke-width="1.5"/>
+  <rect x="36" y="36" width="590" height="8" fill="#2E8B57"/>
+  <text x="331" y="100" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="32" font-weight="650" fill="#1F2A37">Outside wall</text>
+  <text x="331" y="136" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="20" font-weight="500" fill="#5C6770">A short run to a side-wall hood</text>
+
+  <!-- Left scene: dryer, straight duct, hood -->
+  <rect x="78" y="360" width="150" height="176" rx="8" fill="#FBF9F6" stroke="#1F2A37" stroke-width="3"/>
+  <rect x="78" y="360" width="150" height="32" rx="8" fill="#1F2A37"/>
+  <rect x="78" y="382" width="150" height="10" fill="#1F2A37"/>
+  <circle cx="104" cy="376" r="5" fill="#E8632B"/>
+  <circle cx="153" cy="456" r="42" fill="#EEF3F6" stroke="#5E6A75" stroke-width="2.6"/>
+  <circle cx="153" cy="456" r="28" fill="#F7FBFC" stroke="#C5D0D6" stroke-width="1.6"/>
+
+  <path d="M228 430 H470" fill="none" stroke="#5E6A75" stroke-width="28" stroke-linecap="butt"/>
+  <path d="M236 430 H462" fill="none" stroke="#F4F8FA" stroke-width="16"/>
+  <path d="M250 436 H450" stroke="#E7D3B0" stroke-width="3" stroke-linecap="round"/>
+
+  <rect x="470" y="400" width="22" height="60" fill="#C5D0D6"/>
+  <path d="M492 392 H560 a6 6 0 0 1 6 6 V462 a6 6 0 0 1 -6 6 H492 Z" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.6"/>
+  <path d="M560 400 L596 378 L596 396 L566 424 Z" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <text x="153" y="568" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2A37">Dryer</text>
+  <text x="360" y="400" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#5C6770">Straight duct</text>
+  <text x="540" y="500" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2A37">Hood</text>
+
+  <g font-family="Inter, Liberation Sans, sans-serif" font-size="22" font-weight="600" fill="#1F2A37">
+    <circle cx="100" cy="620" r="14" fill="#E7F4EC" stroke="#2E8B57" stroke-width="2"/>
+    <text x="126" y="627">One opening, close to the machine</text>
+  </g>
+
+  <rect x="654" y="36" width="590" height="648" fill="#FBF9F6" stroke="#C9C1B6" stroke-width="1.5"/>
+  <rect x="654" y="36" width="590" height="8" fill="#E8632B"/>
+  <text x="949" y="100" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="32" font-weight="650" fill="#1F2A37">Closet stack</text>
+  <text x="949" y="136" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="20" font-weight="500" fill="#5C6770">Two turns before a roof cap</text>
+
+  <!-- Right scene: stacked pair and a rising duct -->
+  <rect x="700" y="430" width="132" height="120" rx="6" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.6"/>
+  <circle cx="766" cy="494" r="26" fill="#EEF3F6" stroke="#5E6A75" stroke-width="2"/>
+  <rect x="700" y="312" width="132" height="112" rx="6" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.6"/>
+  <rect x="700" y="312" width="132" height="24" rx="6" fill="#1F2A37"/>
+  <rect x="700" y="328" width="132" height="8" fill="#1F2A37"/>
+  <circle cx="724" cy="324" r="4" fill="#E8632B"/>
+  <circle cx="766" cy="372" r="24" fill="#EEF3F6" stroke="#5E6A75" stroke-width="2"/>
+
+  <!-- Horizontal from dryer, elbow up, horizontal to roof cap -->
+  <path d="M832 360 H900 V210 H1088" fill="none" stroke="#5E6A75" stroke-width="26" stroke-linejoin="round" stroke-linecap="butt"/>
+  <path d="M832 360 H888 V222 H1080" fill="none" stroke="#F4F8FA" stroke-width="14" stroke-linejoin="round" stroke-linecap="butt"/>
+  <!-- Lint on the outside of the lower elbow and along the riser -->
+  <path d="M860 372 H892 V250" fill="none" stroke="#C4A574" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M900 232 H1040" fill="none" stroke="#C4A574" stroke-width="6" stroke-linecap="round"/>
+  <g fill="#8A6430" opacity="0.75">
+    <circle cx="878" cy="368" r="2.2"/>
+    <circle cx="894" cy="300" r="2"/>
+    <circle cx="894" cy="250" r="2"/>
+    <circle cx="960" cy="226" r="2.1"/>
+    <circle cx="1024" cy="224" r="1.8"/>
+  </g>
+
+  <!-- Roof and cap -->
+  <path d="M1040 250 L1120 168 L1200 250" fill="#E6DDD2" stroke="#1F2A37" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="1096" y="148" width="48" height="36" rx="3" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.4"/>
+  <path d="M1144 156 L1172 140 L1172 158 L1148 170 Z" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2" stroke-linejoin="round"/>
+
+  <text x="766" y="578" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2A37">Stack</text>
+  <text x="968" y="300" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#5C6770">Elbow</text>
+  <text x="1120" y="292" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2A37">Roof cap</text>
+
+  <g font-family="Inter, Liberation Sans, sans-serif" font-size="22" font-weight="600" fill="#1F2A37">
+    <circle cx="718" cy="620" r="14" fill="#FDE8DF" stroke="#E8632B" stroke-width="2"/>
+    <text x="744" y="627">Lint settles in each turn</text>
+  </g>
+</svg>
