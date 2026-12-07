@@ -85,13 +85,13 @@
   <g font-family="Inter, Liberation Sans, sans-serif" font-size="22" font-weight="600" fill="#1F2A37">
     <circle cx="498" cy="510" r="16" fill="#FDE8DF" stroke="#E8632B" stroke-width="2"/>
     <text x="498" y="516" text-anchor="middle" font-size="16" font-weight="700" fill="#E8632B">1</text>
-    <text x="526" y="517">Look before you push</text>
+    <text x="526" y="517">Do not pull the stack</text>
 
     <circle cx="498" cy="572" r="16" fill="#FDE8DF" stroke="#E8632B" stroke-width="2"/>
     <text x="498" y="578" text-anchor="middle" font-size="16" font-weight="700" fill="#E8632B">2</text>
-    <text x="526" y="579">No flat spot, no kink</text>
+    <text x="526" y="579">Only what you can see</text>
   </g>
-  <text x="640" y="640" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#E8632B">A tight gap still needs a round pipe</text>
+  <text x="640" y="640" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#E8632B">Leave the pair where it is</text>
 
   <!-- Hood -->
   <rect x="856" y="36" width="392" height="648" fill="#FBF9F6" stroke="#C9C1B6" stroke-width="1.5"/>
