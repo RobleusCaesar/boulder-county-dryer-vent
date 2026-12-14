@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+  <title>A short side-wall dryer run beside a basement laundry whose duct turns and rises to an upper hood</title>
+  <rect width="1280" height="720" fill="#F6F1EA"/>
+
+  <rect x="36" y="36" width="590" height="648" fill="#FBF9F6" stroke="#C9C1B6" stroke-width="1.5"/>
+  <rect x="36" y="36" width="590" height="8" fill="#2E8B57"/>
+  <text x="331" y="100" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="32" font-weight="650" fill="#1F2A37">Outside wall</text>
+  <text x="331" y="136" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="20" font-weight="500" fill="#5C6770">A short run on the ground floor</text>
+
+  <!-- Interior floor and a slice of older siding beyond the hood -->
+  <rect x="70" y="500" width="250" height="16" fill="#E7E0D6"/>
+  <rect x="400" y="188" width="180" height="312" fill="#E7EEF2"/>
+  <g stroke="#C5D0D6" stroke-width="2">
+    <line x1="400" y1="228" x2="580" y2="228"/>
+    <line x1="400" y1="268" x2="580" y2="268"/>
+    <line x1="400" y1="308" x2="580" y2="308"/>
+    <line x1="400" y1="348" x2="580" y2="348"/>
+    <line x1="400" y1="388" x2="580" y2="388"/>
+    <line x1="400" y1="428" x2="580" y2="428"/>
+    <line x1="400" y1="468" x2="580" y2="468"/>
+  </g>
+  <rect x="400" y="500" width="180" height="16" fill="#D5DDD4"/>
+  <rect x="470" y="210" width="70" height="84" fill="#F7FBFC" stroke="#1F2A37" stroke-width="2"/>
+  <line x1="505" y1="210" x2="505" y2="294" stroke="#1F2A37" stroke-width="1.6"/>
+  <line x1="470" y1="252" x2="540" y2="252" stroke="#1F2A37" stroke-width="1.6"/>
+
+  <rect x="92" y="332" width="168" height="168" rx="8" fill="#FBF9F6" stroke="#1F2A37" stroke-width="3"/>
+  <rect x="92" y="332" width="168" height="32" rx="8" fill="#1F2A37"/>
+  <rect x="92" y="354" width="168" height="10" fill="#1F2A37"/>
+  <circle cx="116" cy="348" r="5" fill="#E8632B"/>
+  <circle cx="176" cy="424" r="40" fill="#EEF3F6" stroke="#5E6A75" stroke-width="2.6"/>
+  <circle cx="176" cy="424" r="26" fill="#F7FBFC" stroke="#C5D0D6" stroke-width="1.6"/>
+
+  <path d="M260 408 H400" fill="none" stroke="#5E6A75" stroke-width="26" stroke-linecap="butt"/>
+  <path d="M268 408 H392" fill="none" stroke="#F4F8FA" stroke-width="14"/>
+
+  <path d="M400 378 H468 a6 6 0 0 1 6 6 V444 a6 6 0 0 1 -6 6 H400 Z" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.6"/>
+  <path d="M474 386 L528 348 L528 374 L480 412 Z" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <text x="176" y="548" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2A37">Dryer</text>
+  <text x="330" y="368" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#5C6770">Short metal run</text>
+  <text x="470" y="548" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2A37">Side-wall hood</text>
+
+  <g font-family="Inter, Liberation Sans, sans-serif" font-size="22" font-weight="600" fill="#1F2A37">
+    <circle cx="100" cy="620" r="14" fill="#E7F4EC" stroke="#2E8B57" stroke-width="2"/>
+    <path d="M94 620 l4 5 9-11" fill="none" stroke="#2E8B57" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="126" y="627">One opening, close to the machine</text>
+  </g>
+
+  <rect x="654" y="36" width="590" height="648" fill="#FBF9F6" stroke="#C9C1B6" stroke-width="1.5"/>
+  <rect x="654" y="36" width="590" height="8" fill="#E8632B"/>
+  <text x="949" y="100" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="32" font-weight="650" fill="#1F2A37">Basement laundry</text>
+  <text x="949" y="136" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="20" font-weight="500" fill="#5C6770">The duct turns, then rises</text>
+
+  <!-- First floor band and basement -->
+  <rect x="690" y="168" width="520" height="86" fill="#E7EEF2"/>
+  <g stroke="#C5D0D6" stroke-width="2">
+    <line x1="690" y1="196" x2="1210" y2="196"/>
+    <line x1="690" y1="228" x2="1210" y2="228"/>
+  </g>
+  <rect x="690" y="254" width="520" height="22" fill="#CDBFAF"/>
+  <g stroke="#B7A898" stroke-width="3">
+    <line x1="710" y1="254" x2="710" y2="276"/>
+    <line x1="760" y1="254" x2="760" y2="276"/>
+    <line x1="810" y1="254" x2="810" y2="276"/>
+    <line x1="860" y1="254" x2="860" y2="276"/>
+    <line x1="910" y1="254" x2="910" y2="276"/>
+    <line x1="960" y1="254" x2="960" y2="276"/>
+    <line x1="1010" y1="254" x2="1010" y2="276"/>
+    <line x1="1060" y1="254" x2="1060" y2="276"/>
+    <line x1="1110" y1="254" x2="1110" y2="276"/>
+    <line x1="1160" y1="254" x2="1160" y2="276"/>
+  </g>
+  <rect x="690" y="520" width="520" height="18" fill="#E7E0D6"/>
+
+  <!-- High basement window, clear of the duct -->
+  <rect x="992" y="408" width="70" height="30" fill="#E7EEF2" stroke="#1F2A37" stroke-width="2"/>
+  <line x1="992" y1="423" x2="1062" y2="423" stroke="#1F2A37" stroke-width="1.4"/>
+
+  <!-- Stairs -->
+  <path d="M700 520 L700 430 L790 430 L790 520 Z" fill="#F3EFE8" stroke="#1F2A37" stroke-width="2"/>
+  <path d="M700 448 H790 M700 466 H790 M700 484 H790 M700 502 H790" stroke="#C9C1B6" stroke-width="2"/>
+
+  <!-- Basement dryer -->
+  <rect x="820" y="392" width="140" height="128" rx="6" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.6"/>
+  <rect x="820" y="392" width="140" height="24" rx="6" fill="#1F2A37"/>
+  <rect x="820" y="408" width="140" height="8" fill="#1F2A37"/>
+  <circle cx="842" cy="404" r="4" fill="#E8632B"/>
+  <circle cx="890" cy="462" r="30" fill="#EEF3F6" stroke="#5E6A75" stroke-width="2.2"/>
+
+  <!-- Rise, long horizontal in the joists, then up to the hood -->
+  <path d="M960 450 V300 H1120 V200" fill="none" stroke="#5E6A75" stroke-width="26" stroke-linejoin="round" stroke-linecap="butt"/>
+  <path d="M960 450 V304 H1116 V204" fill="none" stroke="#F4F8FA" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M980 430 V320 H1100" fill="none" stroke="#D7C4A2" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="#8A6430" opacity="0.75">
+    <circle cx="1004" cy="360" r="2.4"/>
+    <circle cx="1040" cy="308" r="2.6"/>
+    <circle cx="1076" cy="308" r="2.2"/>
+    <circle cx="1108" cy="286" r="2.4"/>
+  </g>
+
+  <path d="M1104 176 H1168 a6 6 0 0 1 6 6 V230 a6 6 0 0 1 -6 6 H1104 Z" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.4"/>
+  <path d="M1174 182 L1210 158 L1210 176 L1180 202 Z" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2" stroke-linejoin="round"/>
+
+  <text x="890" y="560" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2A37">Dryer</text>
+  <text x="1040" y="360" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#8A6430">Lint in the turn</text>
+  <text x="1090" y="200" text-anchor="end" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2A37">Upper hood</text>
+
+  <g font-family="Inter, Liberation Sans, sans-serif" font-size="22" font-weight="600" fill="#1F2A37">
+    <circle cx="718" cy="620" r="14" fill="#FDE8DF" stroke="#E8632B" stroke-width="2"/>
+    <text x="718" y="625" text-anchor="middle" font-size="14" font-weight="700" fill="#E8632B">!</text>
+    <text x="744" y="627">More pipe, and a place lint settles</text>
+  </g>
+</svg>
