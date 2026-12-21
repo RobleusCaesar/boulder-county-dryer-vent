@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+  <title>A townhome dryer that exits a side wall beside a townhome dryer that climbs to a roof cap</title>
+  <rect width="1280" height="720" fill="#F6F1EA"/>
+
+  <rect x="36" y="36" width="590" height="648" fill="#FBF9F6" stroke="#C9C1B6" stroke-width="1.5"/>
+  <rect x="36" y="36" width="590" height="8" fill="#2E8B57"/>
+  <text x="331" y="100" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="32" font-weight="650" fill="#1F2A37">Side-wall hood</text>
+  <text x="331" y="136" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="20" font-weight="500" fill="#5C6770">The duct leaves through an outside wall</text>
+
+  <!-- Left townhome slice -->
+  <rect x="78" y="228" width="250" height="320" fill="#F3EFE8" stroke="#1F2A37" stroke-width="2.2"/>
+  <rect x="328" y="228" width="28" height="320" fill="#E6DDD2" stroke="#1F2A37" stroke-width="2"/>
+  <rect x="356" y="228" width="210" height="320" fill="#E7EEF2"/>
+  <g stroke="#C5D0D6" stroke-width="2">
+    <line x1="356" y1="268" x2="566" y2="268"/>
+    <line x1="356" y1="308" x2="566" y2="308"/>
+    <line x1="356" y1="348" x2="566" y2="348"/>
+    <line x1="356" y1="428" x2="566" y2="428"/>
+    <line x1="356" y1="468" x2="566" y2="468"/>
+    <line x1="356" y1="508" x2="566" y2="508"/>
+  </g>
+  <rect x="78" y="548" width="488" height="16" fill="#E7E0D6"/>
+  <path d="M78 228 L204 168 L356 228" fill="#E6DDD2" stroke="#1F2A37" stroke-width="2" stroke-linejoin="round"/>
+
+  <rect x="118" y="392" width="128" height="140" rx="6" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.6"/>
+  <rect x="118" y="392" width="128" height="24" rx="6" fill="#1F2A37"/>
+  <rect x="118" y="408" width="128" height="8" fill="#1F2A37"/>
+  <circle cx="140" cy="404" r="4" fill="#E8632B"/>
+  <circle cx="182" cy="468" r="30" fill="#EEF3F6" stroke="#5E6A75" stroke-width="2.2"/>
+
+  <path d="M246 450 H328 V360 H400" fill="none" stroke="#5E6A75" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M246 450 H316 V372 H392" fill="none" stroke="#F4F8FA" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M270 460 H316 V384 H380" fill="none" stroke="#C4A574" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="#8A6430" opacity="0.75">
+    <circle cx="300" cy="456" r="2.1"/>
+    <circle cx="322" cy="410" r="2.2"/>
+    <circle cx="360" cy="378" r="2"/>
+  </g>
+
+  <path d="M400 332 H468 a6 6 0 0 1 6 6 V392 a6 6 0 0 1 -6 6 H400 Z" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.4"/>
+  <path d="M474 340 L528 312 L528 338 L480 366 Z" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2" stroke-linejoin="round"/>
+
+  <text x="182" y="592" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2A37">Dryer</text>
+  <text x="268" y="348" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#8A6430">Elbow</text>
+  <text x="500" y="430" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2A37">Hood</text>
+
+  <g font-family="Inter, Liberation Sans, sans-serif" font-size="20" font-weight="600" fill="#1F2A37">
+    <circle cx="92" cy="620" r="14" fill="#E7F4EC" stroke="#2E8B57" stroke-width="2"/>
+    <text x="118" y="626">A hood you can see from the yard</text>
+  </g>
+
+  <rect x="654" y="36" width="590" height="648" fill="#FBF9F6" stroke="#C9C1B6" stroke-width="1.5"/>
+  <rect x="654" y="36" width="590" height="8" fill="#E8632B"/>
+  <text x="949" y="100" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="32" font-weight="650" fill="#1F2A37">Roof cap</text>
+  <text x="949" y="136" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="20" font-weight="500" fill="#5C6770">The duct climbs, then leaves through the roof</text>
+
+  <!-- Right two-story townhome -->
+  <rect x="710" y="228" width="470" height="320" fill="#F3EFE8" stroke="#1F2A37" stroke-width="2.2"/>
+  <rect x="710" y="372" width="470" height="16" fill="#CDBFAF"/>
+  <path d="M710 228 L945 164 L1180 228" fill="#E6DDD2" stroke="#1F2A37" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="710" y="548" width="470" height="16" fill="#E7E0D6"/>
+  <rect x="760" y="250" width="70" height="52" fill="#F7FBFC" stroke="#1F2A37" stroke-width="1.6"/>
+  <line x1="795" y1="250" x2="795" y2="302" stroke="#1F2A37" stroke-width="1.3"/>
+  <line x1="760" y1="276" x2="830" y2="276" stroke="#1F2A37" stroke-width="1.3"/>
+
+  <rect x="748" y="430" width="118" height="108" rx="6" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.6"/>
+  <rect x="748" y="430" width="118" height="22" rx="6" fill="#1F2A37"/>
+  <rect x="748" y="444" width="118" height="8" fill="#1F2A37"/>
+  <circle cx="768" cy="441" r="3.5" fill="#E8632B"/>
+  <circle cx="807" cy="490" r="26" fill="#EEF3F6" stroke="#5E6A75" stroke-width="2.2"/>
+
+  <path d="M866 478 H980 V220 H1048" fill="none" stroke="#5E6A75" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M866 478 H968 V232 H1040" fill="none" stroke="#F4F8FA" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M890 488 H968 V248 H1030" fill="none" stroke="#C4A574" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="#8A6430" opacity="0.8">
+    <circle cx="930" cy="484" r="2.2"/>
+    <circle cx="974" cy="400" r="2.3"/>
+    <circle cx="974" cy="320" r="2.1"/>
+    <circle cx="974" cy="250" r="2.2"/>
+    <circle cx="1010" cy="242" r="2"/>
+  </g>
+
+  <rect x="1024" y="188" width="48" height="34" rx="3" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.2"/>
+  <path d="M1072 194 L1104 178 L1104 196 L1076 210 Z" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="860" y1="188" x2="910" y2="206" stroke="#E8632B" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="910" y1="188" x2="860" y2="206" stroke="#E8632B" stroke-width="4.5" stroke-linecap="round"/>
+
+  <text x="807" y="592" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2A37">Dryer</text>
+  <text x="1010" y="340" text-anchor="start" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#8A6430">Rise</text>
+  <text x="1136" y="248" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2A37">Cap</text>
+
+  <g font-family="Inter, Liberation Sans, sans-serif" font-size="20" font-weight="600" fill="#1F2A37">
+    <circle cx="710" cy="620" r="14" fill="#FDE8DF" stroke="#E8632B" stroke-width="2"/>
+    <text x="736" y="626">Look from the yard. Stay off the roof.</text>
+  </g>
+</svg>
