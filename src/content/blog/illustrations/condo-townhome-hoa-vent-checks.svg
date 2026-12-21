@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+  <title>Three checks before a condo or townhome dryer vent clean: the lint screen, a ground-level hood, and the HOA papers</title>
+  <rect width="1280" height="720" fill="#F6F1EA"/>
+
+  <!-- Screen -->
+  <rect x="32" y="36" width="392" height="648" fill="#FBF9F6" stroke="#C9C1B6" stroke-width="1.5"/>
+  <rect x="32" y="36" width="392" height="8" fill="#2E8B57"/>
+  <text x="228" y="108" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="32" font-weight="650" fill="#1F2A37">Screen</text>
+  <text x="228" y="146" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="500" fill="#5C6770">Every load, in the unit</text>
+
+  <rect x="92" y="196" width="272" height="168" rx="8" fill="#F7FBFC" stroke="#1F2A37" stroke-width="3"/>
+  <g stroke="#C5D0D6" stroke-width="1.4">
+    <line x1="108" y1="220" x2="348" y2="220"/>
+    <line x1="108" y1="244" x2="348" y2="244"/>
+    <line x1="108" y1="268" x2="348" y2="268"/>
+    <line x1="108" y1="292" x2="348" y2="292"/>
+    <line x1="108" y1="316" x2="348" y2="316"/>
+    <line x1="108" y1="340" x2="348" y2="340"/>
+    <line x1="132" y1="208" x2="132" y2="352"/>
+    <line x1="168" y1="208" x2="168" y2="352"/>
+    <line x1="204" y1="208" x2="204" y2="352"/>
+    <line x1="240" y1="208" x2="240" y2="352"/>
+    <line x1="276" y1="208" x2="276" y2="352"/>
+    <line x1="312" y1="208" x2="312" y2="352"/>
+    <line x1="348" y1="208" x2="348" y2="352"/>
+  </g>
+  <path d="M116 286 H340" stroke="#D7C4A2" stroke-width="16" stroke-linecap="round" opacity="0.95"/>
+  <g fill="#8A6430" opacity="0.55">
+    <circle cx="160" cy="290" r="2.4"/>
+    <circle cx="210" cy="296" r="2"/>
+    <circle cx="268" cy="288" r="2.2"/>
+    <circle cx="318" cy="294" r="1.8"/>
+  </g>
+
+  <g font-family="Inter, Liberation Sans, sans-serif" font-size="22" font-weight="600" fill="#1F2A37">
+    <circle cx="86" cy="430" r="16" fill="#E7F4EC" stroke="#2E8B57" stroke-width="2"/>
+    <path d="M78 430 l5 6 12-14" fill="none" stroke="#2E8B57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="114" y="437">Peel the mat off</text>
+
+    <circle cx="86" cy="500" r="16" fill="#E7F4EC" stroke="#2E8B57" stroke-width="2"/>
+    <path d="M78 500 l5 6 12-14" fill="none" stroke="#2E8B57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="114" y="507">Seat the screen again</text>
+
+    <circle cx="86" cy="570" r="16" fill="#FDE8DF" stroke="#E8632B" stroke-width="2"/>
+    <path d="M78 562 l16 16 M94 562 l-16 16" fill="none" stroke="#E8632B" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="114" y="577">Do not pull a stack</text>
+  </g>
+  <text x="228" y="640" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#2E8B57">The screen is yours every load</text>
+
+  <!-- Hood -->
+  <rect x="444" y="36" width="392" height="648" fill="#FBF9F6" stroke="#C9C1B6" stroke-width="1.5"/>
+  <rect x="444" y="36" width="392" height="8" fill="#1F2A37"/>
+  <text x="640" y="108" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="32" font-weight="650" fill="#1F2A37">Hood</text>
+  <text x="640" y="146" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="500" fill="#5C6770">From the walkway only</text>
+
+  <rect x="488" y="196" width="304" height="210" fill="#E7EEF2"/>
+  <g stroke="#C5D0D6" stroke-width="2">
+    <line x1="488" y1="228" x2="792" y2="228"/>
+    <line x1="488" y1="264" x2="792" y2="264"/>
+    <line x1="488" y1="300" x2="792" y2="300"/>
+    <line x1="488" y1="336" x2="792" y2="336"/>
+    <line x1="488" y1="372" x2="792" y2="372"/>
+  </g>
+  <rect x="488" y="386" width="304" height="20" fill="#D5DDD4"/>
+  <path d="M560 236 H684 a6 6 0 0 1 6 6 V326 a6 6 0 0 1 -6 6 H560 Z" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.6"/>
+  <path d="M690 242 L750 214 L750 236 L696 264 Z" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M722 232 l16 5 -12 12" fill="none" stroke="#E8632B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M568 204 L640 168 L712 204" fill="#E6DDD2" stroke="#1F2A37" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="604" y1="180" x2="676" y2="192" stroke="#E8632B" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="676" y1="180" x2="604" y2="192" stroke="#E8632B" stroke-width="4.5" stroke-linecap="round"/>
+
+  <g font-family="Inter, Liberation Sans, sans-serif" font-size="22" font-weight="600" fill="#1F2A37">
+    <circle cx="498" cy="470" r="16" fill="#EEF1F4" stroke="#1F2A37" stroke-width="2"/>
+    <text x="498" y="476" text-anchor="middle" font-size="16" font-weight="700" fill="#1F2A37">1</text>
+    <text x="526" y="477">Flap opens on a cycle</text>
+
+    <circle cx="498" cy="532" r="16" fill="#EEF1F4" stroke="#1F2A37" stroke-width="2"/>
+    <text x="498" y="538" text-anchor="middle" font-size="16" font-weight="700" fill="#1F2A37">2</text>
+    <text x="526" y="539">Look for packed lint</text>
+
+    <circle cx="498" cy="594" r="16" fill="#FDE8DF" stroke="#E8632B" stroke-width="2"/>
+    <path d="M490 586 l16 16 M506 586 l-16 16" fill="none" stroke="#E8632B" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="526" y="601">Stay off the roof</text>
+  </g>
+  <text x="640" y="650" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2A37">A shared wall is not a ladder job</text>
+
+  <!-- HOA papers -->
+  <rect x="856" y="36" width="392" height="648" fill="#FBF9F6" stroke="#C9C1B6" stroke-width="1.5"/>
+  <rect x="856" y="36" width="392" height="8" fill="#E8632B"/>
+  <text x="1052" y="108" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="32" font-weight="650" fill="#1F2A37">HOA papers</text>
+  <text x="1052" y="146" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="500" fill="#5C6770">Before you book</text>
+
+  <rect x="916" y="188" width="272" height="230" rx="6" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.6"/>
+  <rect x="916" y="188" width="272" height="36" fill="#1F2A37"/>
+  <text x="1052" y="212" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="16" font-weight="600" fill="#FBF9F6">Declaration</text>
+  <g stroke="#C9C1B6" stroke-width="2" stroke-linecap="round">
+    <line x1="944" y1="252" x2="1160" y2="252"/>
+    <line x1="944" y1="284" x2="1160" y2="284"/>
+    <line x1="944" y1="316" x2="1160" y2="316"/>
+    <line x1="944" y1="348" x2="1108" y2="348"/>
+  </g>
+  <text x="1052" y="392" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#5C6770">Who maintains the duct</text>
+
+  <g font-family="Inter, Liberation Sans, sans-serif" font-size="20" font-weight="600" fill="#1F2A37">
+    <circle cx="902" cy="470" r="16" fill="#EEF1F4" stroke="#1F2A37" stroke-width="2"/>
+    <text x="902" y="476" text-anchor="middle" font-size="16" font-weight="700" fill="#1F2A37">1</text>
+    <text x="930" y="477">Who books the clean</text>
+
+    <circle cx="902" cy="528" r="16" fill="#EEF1F4" stroke="#1F2A37" stroke-width="2"/>
+    <text x="902" y="534" text-anchor="middle" font-size="16" font-weight="700" fill="#1F2A37">2</text>
+    <text x="930" y="535">Roof access rules</text>
+
+    <circle cx="902" cy="586" r="16" fill="#EEF1F4" stroke="#1F2A37" stroke-width="2"/>
+    <text x="902" y="592" text-anchor="middle" font-size="16" font-weight="700" fill="#1F2A37">3</text>
+    <text x="930" y="593">Insurance on file</text>
+  </g>
+  <text x="1052" y="650" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#E8632B">Ask the manager before the visit</text>
+</svg>
