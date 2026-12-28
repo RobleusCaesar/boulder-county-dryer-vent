@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+  <title>Three gas dryer safety checks: a carbon monoxide alarm outside sleeping areas, a look at the outdoor hood, and leaving the gas line to a licensed technician</title>
+  <rect width="1280" height="720" fill="#F6F1EA"/>
+
+  <!-- CO alarm -->
+  <rect x="32" y="36" width="392" height="648" fill="#FBF9F6" stroke="#C9C1B6" stroke-width="1.5"/>
+  <rect x="32" y="36" width="392" height="8" fill="#2E8B57"/>
+  <text x="228" y="108" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="32" font-weight="650" fill="#1F2A37">CO alarm</text>
+  <text x="228" y="146" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="500" fill="#5C6770">Every level, outside bedrooms</text>
+
+  <rect x="92" y="188" width="272" height="188" rx="10" fill="#F7FBFC" stroke="#1F2A37" stroke-width="2.6"/>
+  <circle cx="228" cy="268" r="52" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.4"/>
+  <circle cx="228" cy="268" r="18" fill="#E7F4EC" stroke="#2E8B57" stroke-width="2"/>
+  <text x="228" y="274" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="16" font-weight="700" fill="#2E8B57">CO</text>
+  <rect x="196" y="332" width="64" height="18" rx="4" fill="#1F2A37"/>
+  <text x="228" y="346" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="11" font-weight="600" fill="#FBF9F6">TEST</text>
+
+  <g font-family="Inter, Liberation Sans, sans-serif" font-size="20" font-weight="600" fill="#1F2A37">
+    <circle cx="86" cy="430" r="16" fill="#E7F4EC" stroke="#2E8B57" stroke-width="2"/>
+    <path d="M78 430 l5 6 12-14" fill="none" stroke="#2E8B57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="114" y="437">Outside sleeping areas</text>
+
+    <circle cx="86" cy="492" r="16" fill="#E7F4EC" stroke="#2E8B57" stroke-width="2"/>
+    <path d="M78 492 l5 6 12-14" fill="none" stroke="#2E8B57" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="114" y="499">On every level</text>
+
+    <circle cx="86" cy="554" r="16" fill="#FDE8DF" stroke="#E8632B" stroke-width="2"/>
+    <path d="M78 546 l16 16 M94 546 l-16 16" fill="none" stroke="#E8632B" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="114" y="561">Not above the dryer</text>
+  </g>
+  <text x="228" y="640" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#2E8B57">If it sounds, get out and call 911</text>
+
+  <!-- Hood -->
+  <rect x="444" y="36" width="392" height="648" fill="#FBF9F6" stroke="#C9C1B6" stroke-width="1.5"/>
+  <rect x="444" y="36" width="392" height="8" fill="#1F2A37"/>
+  <text x="640" y="108" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="32" font-weight="650" fill="#1F2A37">Hood</text>
+  <text x="640" y="146" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="500" fill="#5C6770">From the yard only</text>
+
+  <rect x="488" y="188" width="304" height="210" fill="#E7EEF2"/>
+  <g stroke="#C5D0D6" stroke-width="2">
+    <line x1="488" y1="228" x2="792" y2="228"/>
+    <line x1="488" y1="268" x2="792" y2="268"/>
+    <line x1="488" y1="308" x2="792" y2="308"/>
+    <line x1="488" y1="348" x2="792" y2="348"/>
+  </g>
+  <rect x="488" y="378" width="304" height="20" fill="#D5DDD4"/>
+  <path d="M560 228 H684 a6 6 0 0 1 6 6 V318 a6 6 0 0 1 -6 6 H560 Z" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.6"/>
+  <path d="M690 234 L750 206 L750 228 L696 256 Z" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M722 224 l16 5 -12 12" fill="none" stroke="#E8632B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g font-family="Inter, Liberation Sans, sans-serif" font-size="20" font-weight="600" fill="#1F2A37">
+    <circle cx="498" cy="460" r="16" fill="#EEF1F4" stroke="#1F2A37" stroke-width="2"/>
+    <text x="498" y="466" text-anchor="middle" font-size="16" font-weight="700" fill="#1F2A37">1</text>
+    <text x="526" y="467">Flap opens on a cycle</text>
+
+    <circle cx="498" cy="522" r="16" fill="#EEF1F4" stroke="#1F2A37" stroke-width="2"/>
+    <text x="498" y="528" text-anchor="middle" font-size="16" font-weight="700" fill="#1F2A37">2</text>
+    <text x="526" y="529">Warm air a few inches out</text>
+
+    <circle cx="498" cy="584" r="16" fill="#FDE8DF" stroke="#E8632B" stroke-width="2"/>
+    <path d="M490 576 l16 16 M506 576 l-16 16" fill="none" stroke="#E8632B" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="526" y="591">Stay off the roof</text>
+  </g>
+  <text x="640" y="650" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2A37">Weak air is a blocked path</text>
+
+  <!-- Gas line -->
+  <rect x="856" y="36" width="392" height="648" fill="#FBF9F6" stroke="#C9C1B6" stroke-width="1.5"/>
+  <rect x="856" y="36" width="392" height="8" fill="#E8632B"/>
+  <text x="1052" y="108" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="32" font-weight="650" fill="#1F2A37">Gas line</text>
+  <text x="1052" y="146" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="500" fill="#5C6770">Leave it to a licensed pro</text>
+
+  <rect x="930" y="196" width="150" height="170" rx="8" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.6"/>
+  <rect x="930" y="196" width="150" height="28" rx="8" fill="#1F2A37"/>
+  <rect x="930" y="214" width="150" height="10" fill="#1F2A37"/>
+  <circle cx="952" cy="210" r="4" fill="#E8632B"/>
+  <circle cx="1005" cy="292" r="32" fill="#EEF3F6" stroke="#5E6A75" stroke-width="2.2"/>
+  <path d="M1080 330 C1120 330 1148 300 1148 260" fill="none" stroke="#8A6430" stroke-width="6" stroke-linecap="round"/>
+  <rect x="1134" y="232" width="28" height="28" rx="3" fill="#FBF9F6" stroke="#1F2A37" stroke-width="1.8"/>
+  <line x1="1110" y1="248" x2="1170" y2="276" stroke="#E8632B" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="1170" y1="248" x2="1110" y2="276" stroke="#E8632B" stroke-width="4.5" stroke-linecap="round"/>
+
+  <g font-family="Inter, Liberation Sans, sans-serif" font-size="20" font-weight="600" fill="#1F2A37">
+    <circle cx="910" cy="430" r="16" fill="#FDE8DF" stroke="#E8632B" stroke-width="2"/>
+    <path d="M902 422 l16 16 M918 422 l-16 16" fill="none" stroke="#E8632B" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="938" y="437">Do not pull the connector</text>
+
+    <circle cx="910" cy="492" r="16" fill="#FDE8DF" stroke="#E8632B" stroke-width="2"/>
+    <path d="M902 484 l16 16 M918 484 l-16 16" fill="none" stroke="#E8632B" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="938" y="499">Do not repair the burner</text>
+
+    <circle cx="910" cy="554" r="16" fill="#EEF1F4" stroke="#1F2A37" stroke-width="2"/>
+    <text x="910" y="560" text-anchor="middle" font-size="16" font-weight="700" fill="#1F2A37">3</text>
+    <text x="938" y="561">Call a licensed gas tech</text>
+  </g>
+  <text x="1052" y="640" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#E8632B">We clean the vent. We do not repair gas.</text>
+</svg>
