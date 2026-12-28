@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+  <title>A gas dryer whose vent carries moisture, lint, and combustion exhaust out through a side-wall hood</title>
+  <rect width="1280" height="720" fill="#F6F1EA"/>
+
+  <!-- House -->
+  <rect x="56" y="150" width="790" height="486" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.4"/>
+  <path d="M56 150 L451 42 L846 150" fill="#E6DDD2" stroke="#1F2A37" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="56" y="618" width="790" height="18" fill="#E7E0D6"/>
+
+  <!-- Windows -->
+  <rect x="96" y="196" width="84" height="64" fill="#F7FBFC" stroke="#1F2A37" stroke-width="1.8"/>
+  <line x1="138" y1="196" x2="138" y2="260" stroke="#1F2A37" stroke-width="1.4"/>
+  <line x1="96" y1="228" x2="180" y2="228" stroke="#1F2A37" stroke-width="1.4"/>
+  <rect x="700" y="196" width="84" height="64" fill="#F7FBFC" stroke="#1F2A37" stroke-width="1.8"/>
+  <line x1="742" y1="196" x2="742" y2="260" stroke="#1F2A37" stroke-width="1.4"/>
+  <line x1="700" y1="228" x2="784" y2="228" stroke="#1F2A37" stroke-width="1.4"/>
+
+  <!-- Laundry -->
+  <rect x="96" y="300" width="470" height="300" fill="#F3EFE8" stroke="#1F2A37" stroke-width="2"/>
+  <text x="331" y="332" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#5C6770">Laundry</text>
+
+  <!-- Gas dryer -->
+  <rect x="168" y="368" width="176" height="204" rx="8" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.6"/>
+  <rect x="168" y="368" width="176" height="28" rx="8" fill="#1F2A37"/>
+  <rect x="168" y="386" width="176" height="10" fill="#1F2A37"/>
+  <circle cx="190" cy="382" r="4.5" fill="#E8632B"/>
+  <circle cx="256" cy="478" r="44" fill="#EEF3F6" stroke="#5E6A75" stroke-width="2.2"/>
+  <path d="M256 512 C246 494 252 480 256 468 C260 480 266 494 256 512 Z" fill="#E8632B"/>
+  <path d="M256 506 C250 494 253 486 256 478 C259 486 262 494 256 506 Z" fill="#F6C15A"/>
+  <text x="256" y="536" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="14" font-weight="600" fill="#E8632B">Burner</text>
+  <text x="256" y="594" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2A37">Gas dryer</text>
+
+  <!-- Gas connector -->
+  <path d="M168 530 C132 530 118 512 118 486" fill="none" stroke="#8A6430" stroke-width="5" stroke-linecap="round"/>
+  <rect x="104" y="456" width="28" height="30" rx="3" fill="#FBF9F6" stroke="#1F2A37" stroke-width="1.8"/>
+  <text x="132" y="446" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="14" font-weight="600" fill="#5C6770">Gas line</text>
+
+  <!-- Straight duct from dryer through the wall -->
+  <path d="M344 456 H846" fill="none" stroke="#5E6A75" stroke-width="28"/>
+  <path d="M344 456 H846" fill="none" stroke="#F4F8FA" stroke-width="14"/>
+  <path d="M360 464 H838" fill="none" stroke="#C4A574" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Labels above the duct, clear of the pipe -->
+  <g font-family="Inter, Liberation Sans, sans-serif" font-size="16" font-weight="600">
+    <rect x="368" y="392" width="112" height="30" rx="15" fill="#E7EEF2" stroke="#5E6A75" stroke-width="1.4"/>
+    <text x="424" y="412" text-anchor="middle" fill="#1F2A37">Moisture</text>
+    <rect x="492" y="392" width="78" height="30" rx="15" fill="#F3E6C8" stroke="#8A6430" stroke-width="1.4"/>
+    <text x="531" y="412" text-anchor="middle" fill="#8A6430">Lint</text>
+    <rect x="582" y="392" width="196" height="30" rx="15" fill="#FDE8DF" stroke="#E8632B" stroke-width="1.4"/>
+    <text x="680" y="412" text-anchor="middle" fill="#E8632B">Combustion exhaust</text>
+  </g>
+
+  <!-- Outside wall and hood -->
+  <rect x="846" y="150" width="36" height="486" fill="#E6DDD2" stroke="#1F2A37" stroke-width="2"/>
+  <rect x="882" y="150" width="342" height="486" fill="#E7EEF2"/>
+  <g stroke="#C5D0D6" stroke-width="2">
+    <line x1="882" y1="204" x2="1224" y2="204"/>
+    <line x1="882" y1="252" x2="1224" y2="252"/>
+    <line x1="882" y1="300" x2="1224" y2="300"/>
+    <line x1="882" y1="520" x2="1224" y2="520"/>
+    <line x1="882" y1="568" x2="1224" y2="568"/>
+  </g>
+  <rect x="882" y="618" width="342" height="18" fill="#D5DDD4"/>
+  <path d="M846 420 H980 a8 8 0 0 1 8 8 V500 a8 8 0 0 1 -8 8 H846 Z" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.6"/>
+  <path d="M988 430 L1064 388 L1064 422 L996 464 Z" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M1028 422 l22 8 -16 16" fill="none" stroke="#E8632B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1054" y="536" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2A37">Outdoor hood</text>
+  <text x="1054" y="184" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#5C6770">Outside</text>
+
+  <g font-family="Inter, Liberation Sans, sans-serif" font-size="20" font-weight="600" fill="#1F2A37">
+    <circle cx="80" cy="684" r="12" fill="#FDE8DF" stroke="#E8632B" stroke-width="2"/>
+    <text x="104" y="690">The same duct that carries lint also carries the burner exhaust. That path has to stay open to the outdoors.</text>
+  </g>
+</svg>

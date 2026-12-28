@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+  <title>A clear gas dryer vent sending exhaust outdoors beside a blocked vent holding heat and combustion exhaust in the laundry</title>
+  <rect width="1280" height="720" fill="#F6F1EA"/>
+
+  <!-- Left: clear -->
+  <rect x="36" y="36" width="590" height="648" fill="#FBF9F6" stroke="#C9C1B6" stroke-width="1.5"/>
+  <rect x="36" y="36" width="590" height="8" fill="#2E8B57"/>
+  <text x="331" y="100" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="32" font-weight="650" fill="#1F2A37">Clear vent</text>
+  <text x="331" y="136" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="20" font-weight="500" fill="#5C6770">Exhaust leaves through the hood</text>
+
+  <rect x="78" y="176" width="250" height="360" fill="#F3EFE8" stroke="#1F2A37" stroke-width="2.2"/>
+  <rect x="328" y="176" width="28" height="360" fill="#E6DDD2" stroke="#1F2A37" stroke-width="2"/>
+  <rect x="356" y="176" width="228" height="360" fill="#E7EEF2"/>
+  <g stroke="#C5D0D6" stroke-width="2">
+    <line x1="356" y1="220" x2="584" y2="220"/>
+    <line x1="356" y1="268" x2="584" y2="268"/>
+    <line x1="356" y1="316" x2="584" y2="316"/>
+    <line x1="356" y1="430" x2="584" y2="430"/>
+    <line x1="356" y1="478" x2="584" y2="478"/>
+  </g>
+  <rect x="78" y="536" width="506" height="16" fill="#E7E0D6"/>
+
+  <rect x="118" y="340" width="128" height="168" rx="6" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.6"/>
+  <rect x="118" y="340" width="128" height="24" rx="6" fill="#1F2A37"/>
+  <rect x="118" y="356" width="128" height="8" fill="#1F2A37"/>
+  <circle cx="140" cy="352" r="4" fill="#E8632B"/>
+  <circle cx="182" cy="430" r="32" fill="#EEF3F6" stroke="#5E6A75" stroke-width="2.2"/>
+  <path d="M182 468 C174 454 178 442 182 432 C186 442 190 454 182 468 Z" fill="#E8632B"/>
+
+  <path d="M246 400 H328 V340 H400" fill="none" stroke="#5E6A75" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M246 400 H316 V352 H392" fill="none" stroke="#F4F8FA" stroke-width="12" stroke-linejoin="round"/>
+
+  <path d="M400 312 H468 a6 6 0 0 1 6 6 V372 a6 6 0 0 1 -6 6 H400 Z" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.4"/>
+  <path d="M474 320 L528 292 L528 318 L480 346 Z" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M500 318 l28 -8" fill="none" stroke="#2E8B57" stroke-width="3" stroke-linecap="round"/>
+  <path d="M508 334 l28 -4" fill="none" stroke="#2E8B57" stroke-width="3" stroke-linecap="round"/>
+
+  <text x="182" y="560" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2A37">Dryer</text>
+  <text x="500" y="400" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2A37">Hood</text>
+
+  <g font-family="Inter, Liberation Sans, sans-serif" font-size="20" font-weight="600" fill="#1F2A37">
+    <circle cx="92" cy="620" r="14" fill="#E7F4EC" stroke="#2E8B57" stroke-width="2"/>
+    <text x="118" y="626">Moisture, lint, and burner exhaust go outside</text>
+  </g>
+
+  <!-- Right: blocked -->
+  <rect x="654" y="36" width="590" height="648" fill="#FBF9F6" stroke="#C9C1B6" stroke-width="1.5"/>
+  <rect x="654" y="36" width="590" height="8" fill="#E8632B"/>
+  <text x="949" y="100" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="32" font-weight="650" fill="#1F2A37">Blocked vent</text>
+  <text x="949" y="136" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="20" font-weight="500" fill="#5C6770">Heat and exhaust stay in the laundry</text>
+
+  <rect x="696" y="176" width="250" height="360" fill="#F3EFE8" stroke="#1F2A37" stroke-width="2.2"/>
+  <rect x="946" y="176" width="28" height="360" fill="#E6DDD2" stroke="#1F2A37" stroke-width="2"/>
+  <rect x="974" y="176" width="228" height="360" fill="#E7EEF2"/>
+  <g stroke="#C5D0D6" stroke-width="2">
+    <line x1="974" y1="220" x2="1202" y2="220"/>
+    <line x1="974" y1="268" x2="1202" y2="268"/>
+    <line x1="974" y1="316" x2="1202" y2="316"/>
+    <line x1="974" y1="430" x2="1202" y2="430"/>
+    <line x1="974" y1="478" x2="1202" y2="478"/>
+  </g>
+  <rect x="696" y="536" width="506" height="16" fill="#E7E0D6"/>
+
+  <rect x="736" y="340" width="128" height="168" rx="6" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.6"/>
+  <rect x="736" y="340" width="128" height="24" rx="6" fill="#E8632B"/>
+  <rect x="736" y="356" width="128" height="8" fill="#E8632B"/>
+  <circle cx="758" cy="352" r="4" fill="#FBF9F6"/>
+  <circle cx="800" cy="430" r="32" fill="#FDE8DF" stroke="#E8632B" stroke-width="2.2"/>
+  <path d="M800 468 C792 454 796 442 800 432 C804 442 808 454 800 468 Z" fill="#E8632B"/>
+
+  <path d="M864 400 H946 V340 H1018" fill="none" stroke="#5E6A75" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M864 400 H934 V352 H1010" fill="none" stroke="#C4A574" stroke-width="12" stroke-linejoin="round"/>
+  <g fill="#8A6430" opacity="0.85">
+    <circle cx="900" cy="406" r="2.4"/>
+    <circle cx="940" cy="372" r="2.2"/>
+    <circle cx="980" cy="348" r="2.3"/>
+    <circle cx="1004" cy="346" r="2.1"/>
+  </g>
+
+  <path d="M1018 312 H1086 a6 6 0 0 1 6 6 V372 a6 6 0 0 1 -6 6 H1018 Z" fill="#FBF9F6" stroke="#1F2A37" stroke-width="2.4"/>
+  <path d="M1092 328 L1138 328 L1138 360 L1092 360 Z" fill="#C4A574" stroke="#1F2A37" stroke-width="2"/>
+  <line x1="1104" y1="292" x2="1164" y2="312" stroke="#E8632B" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="1164" y1="292" x2="1104" y2="312" stroke="#E8632B" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Backdraft arrows into laundry -->
+  <path d="M900 300 C860 280 820 300 800 330" fill="none" stroke="#E8632B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M808 318 l-10 14 16 2" fill="none" stroke="#E8632B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="800" y="560" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#1F2A37">Hot dryer</text>
+  <text x="1048" y="400" text-anchor="middle" font-family="Inter, Liberation Sans, sans-serif" font-size="18" font-weight="600" fill="#8A6430">Packed lint</text>
+
+  <g font-family="Inter, Liberation Sans, sans-serif" font-size="20" font-weight="600" fill="#1F2A37">
+    <circle cx="710" cy="620" r="14" fill="#FDE8DF" stroke="#E8632B" stroke-width="2"/>
+    <text x="736" y="626">A packed duct holds heat and exhaust inside</text>
+  </g>
+</svg>
